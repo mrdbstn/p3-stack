@@ -303,7 +303,7 @@
       "source": "skills/poteto-help/SKILL.md",
       "target": "skills/p3-help/SKILL.md",
       "upstreamSha256": "641d8f39a2dd13f99f8d44d7bee30c0c41db2120209ec7adcb9e5e25b830885d",
-      "portSha256": "c6322df363405d98dd140bdbf1a29cb4b0738e28f3d3b45f3d7f3f314740f496",
+      "portSha256": "25697d5b63deb2b1fa540ea19f6af4ef099c1f67960ea46e0b23ee61188a0b99",
       "kind": "adapted"
     },
     {
@@ -1052,8 +1052,8 @@
       "source": "skills/statechart/SKILL.md",
       "target": "skills/statechart/SKILL.md",
       "upstreamSha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
-      "portSha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
-      "kind": "exact"
+      "portSha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
+      "kind": "adapted"
     },
     {
       "source": "skills/statechart/agents/openai.yaml",
@@ -1066,8 +1066,8 @@
       "source": "skills/statechart/references/render.md",
       "target": "skills/statechart/references/render.md",
       "upstreamSha256": "8cca446eb0c8f87f2ef7b97c4b149f59aacdc153134b4217c4bcde09b10ac3c4",
-      "portSha256": "8cca446eb0c8f87f2ef7b97c4b149f59aacdc153134b4217c4bcde09b10ac3c4",
-      "kind": "exact"
+      "portSha256": "f2f97456246a8ee2d06e2999b347248dd9697ead0b73be3d30030eefad1e1a9b",
+      "kind": "adapted"
     },
     {
       "source": "skills/statechart/scripts/backends/cfg.ts",
@@ -1269,7 +1269,7 @@
       "source": "skills/statechart/scripts/statechart.ts",
       "target": "skills/statechart/scripts/statechart.ts",
       "upstreamSha256": "5d5feff7d78204c828a8e30d531d23419234a81a7149dc3e48efb08dd770d6c1",
-      "portSha256": "2153f6119fb85b227461da1effed7adb0250c98f3a4b10155b69b61a84f5b002",
+      "portSha256": "1c84d79136dbbc33d322399f0f7056191a46a43e46c185fedec76376075c614c",
       "kind": "adapted"
     },
     {
@@ -3880,8 +3880,8 @@
       "source": "skills/statechart/scripts/test/pipeline.test.ts",
       "target": "skills/statechart/scripts/test/pipeline.test.ts",
       "upstreamSha256": "0f091c3e6e104fd545e113ad437df8d4856618a775073a37d41050ebf663e479",
-      "portSha256": "0f091c3e6e104fd545e113ad437df8d4856618a775073a37d41050ebf663e479",
-      "kind": "exact"
+      "portSha256": "e2f6bc9809abad6036bf9993ab423150e04a4f6e57d0c9d02bddc6099a316803",
+      "kind": "adapted"
     },
     {
       "source": "skills/statechart/scripts/test/plain-tlc.test.ts",
@@ -3922,8 +3922,8 @@
       "source": "skills/statechart/scripts/worker.ts",
       "target": "skills/statechart/scripts/worker.ts",
       "upstreamSha256": "1f18ed5ef806982e05e8a40fc217e88257700b28b63cb4acbd647872f85f782b",
-      "portSha256": "1f18ed5ef806982e05e8a40fc217e88257700b28b63cb4acbd647872f85f782b",
-      "kind": "exact"
+      "portSha256": "9a2ef071a41d68a93d67b4723558307d09bfbf9ff7c17591d5d797710a589f58",
+      "kind": "adapted"
     },
     {
       "source": "skills/swarm/SKILL.md",

@@ -6,6 +6,8 @@ The reviewed mirror baseline is pstack **0.15.48**, commit `9dd340887a043aa1da07
 
 pstack helps agents write less, higher quality code through deliberate design, independent review, and proof on the real application. Use individual skills when you need them, or let `/p3-mode` route rigorous work.
 
+This review branch prepares the author's **0.15.49 Lean 4 statechart support** at `4d5593ed7f5d978ab643800443aad3d8c131d289` while the standalone mirror remains 0.15.48. It is a candidate, not a recorded mirror import. The 94-file author delta, including 88 new exact files, is inventoried in [the candidate record](maintenance/cursor-0.15.49-candidate.json); [the review](maintenance/cursor-0.15.49-review.md) explains the pending mirror reconciliation and verification limits.
+
 Compatibility tracks **stable T3 Code v0.1.13**, pinned in [t3-runtime.lock.json](t3-runtime.lock.json). Nightly-only functionality stays optional. Runtime capabilities must still be checked for the installed app/provider combination. The runtime contract covers reported execution models, model-family diversity and Arena's different-vendor judge, scoped history pagination/search, native PR/CI tools with current-head pins, watch results and push-hook approval notes, provider mode restrictions, multi-repository isolation limits, optional structured outputs and fresh-session scheduling, and private secret handoff. Beta Workflows do not replace the source's existing playbooks.
 
 ## Install in WSL or Linux
