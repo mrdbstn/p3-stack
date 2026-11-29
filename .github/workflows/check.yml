@@ -61,6 +61,23 @@ jobs:
           diff -u "$skill/test/corpus/CounterDeadlock/report.md" "$RUNNER_TEMP/statechart-fail/report.md"
           diff -u "$skill/test/corpus/CounterDeadlock/chart.mmd" "$RUNNER_TEMP/statechart-fail/chart.mmd"
           node --disable-warning=ExperimentalWarning --test --test-name-pattern="a spec with" "$skill/test/corpus.test.ts"
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check Lean proofs with the pinned real toolchain
+        env:
+          LEAN_SYSROOT: ${{ runner.temp }}/lean-4.34.1-linux
+        run: |
+          archive="$RUNNER_TEMP/lean-4.34.1-linux.zip"
+          curl -fsSL --retry 2 https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.zip -o "$archive"
+          printf '%s  %s\n' 3013aba02bb8bf31b1cf8c9d956d60fb95bb1c10920dfe91abcaa59cb461ddac "$archive" | sha256sum -c -
+          unzip -q "$archive" -d "$RUNNER_TEMP"
+          "$LEAN_SYSROOT/bin/lean" --version
+          node --disable-warning=ExperimentalWarning --test skills/statechart/scripts/test/lean-live.test.ts
   statechart-windows:
     runs-on: windows-latest
     steps:

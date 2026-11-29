@@ -32,4 +32,6 @@ Detect the environment first. Native Windows uses no-profile PowerShell and tool
 
 Run `node scripts/check.mjs`, `node --test tests/*.test.mjs`, and the helper package's frozen install, full Bun tests, and typecheck. Run the statechart suite on Linux with Node 22.18+ or Node 24, including its recorded TLC corpus and typecheck. Live TLC differential tests additionally require Java and `TLA2TOOLS`; report skipped checks. Bun 1.4.3 is the tested helper runtime. Do not weaken assertions for platform convenience.
 
+For Lean compiler/extractor changes, also run `skills/statechart/scripts/test/lean-live.test.ts` with `LEAN_SYSROOT` pointing to the verified Lean v4.34.1 toolchain. The full statechart suite includes those cases when that variable is set. Recorded/replayed facts do not establish live proof compilation. The Linux Lean CI job verifies the pinned archive checksum and runs these live tests.
+
 After a reviewed source edit, generate the lock proposal at the reviewed source commit using `node scripts/upstream.mjs record --source <pstack-checkout> --ref <commit>`. Apply it with the built-in patch tool, then rerun the checks. Keep PR descriptions explicit about source revision, T3 adaptations, checks, and live-runtime limitations.

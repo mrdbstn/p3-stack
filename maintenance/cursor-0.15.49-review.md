@@ -28,6 +28,8 @@ Reviewed the changed CLI/worker and documentation, toolchain/process/extraction 
 
 Root/helper, Linux/WSL expanded statechart/typecheck, explicit real TLC and live Lean checks are recorded in the PR after execution, including skips and any failure. A Linux Lean archive is checked against both the source pin and the official release's SHA-256 before use in the maintenance cache. Tests must not alter source fixtures to bless differences.
 
+The candidate adds a Linux CI job that verifies that same archive checksum and runs the real Lean live suite. The existing Linux recorded-corpus and Windows TLC jobs remain. Repository instructions require live compilation for Lean compiler/extractor changes, keeping future maintenance distinct from fixture replay.
+
 Live T3/provider skill discovery, model execution and policy enforcement remain unavailable and unrun. Source/schema review and compiler tests are not live model evaluation. The running T3 installation, provider settings and user model files remain untouched.
 
 The concrete merge blocker is the standalone mirror's missing 0.15.49 import. Do not advance its lock to an author SHA under the mirror repository name, claim the candidate is shipped on main, or merge merely because candidate CI is green.
