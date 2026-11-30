@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/backnotprop/pstack",
-  "commit": "9dd340887a043aa1da07a0d5c4e6918bbb3a02a0",
-  "version": "0.15.48",
+  "commit": "3d02484fd5f14d624160d7b07cefbffd5e667550",
+  "version": "0.15.49",
   "scope": "All skills and bundled support files. Harness-neutral principles stay exact. See PORTING.md for reviewed T3 adaptations.",
   "files": [
     {
@@ -302,7 +302,7 @@
     {
       "source": "skills/poteto-help/SKILL.md",
       "target": "skills/p3-help/SKILL.md",
-      "upstreamSha256": "641d8f39a2dd13f99f8d44d7bee30c0c41db2120209ec7adcb9e5e25b830885d",
+      "upstreamSha256": "7f70009400280057a4d2d2f354a44afe8a39b77ecadda8cceb1a2ec5d80fb86f",
       "portSha256": "25697d5b63deb2b1fa540ea19f6af4ef099c1f67960ea46e0b23ee61188a0b99",
       "kind": "adapted"
     },
@@ -1051,9 +1051,9 @@
     {
       "source": "skills/statechart/SKILL.md",
       "target": "skills/statechart/SKILL.md",
-      "upstreamSha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
+      "upstreamSha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
       "portSha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
-      "kind": "adapted"
+      "kind": "exact"
     },
     {
       "source": "skills/statechart/agents/openai.yaml",
@@ -1065,9 +1065,9 @@
     {
       "source": "skills/statechart/references/render.md",
       "target": "skills/statechart/references/render.md",
-      "upstreamSha256": "8cca446eb0c8f87f2ef7b97c4b149f59aacdc153134b4217c4bcde09b10ac3c4",
+      "upstreamSha256": "f2f97456246a8ee2d06e2999b347248dd9697ead0b73be3d30030eefad1e1a9b",
       "portSha256": "f2f97456246a8ee2d06e2999b347248dd9697ead0b73be3d30030eefad1e1a9b",
-      "kind": "adapted"
+      "kind": "exact"
     },
     {
       "source": "skills/statechart/scripts/backends/cfg.ts",
@@ -1182,6 +1182,160 @@
       "kind": "adapted"
     },
     {
+      "source": "skills/statechart/scripts/lean/Extract.lean",
+      "target": "skills/statechart/scripts/lean/Extract.lean",
+      "upstreamSha256": "61facbc8670af16694ce8ebdf46d1952f2cc17ccb21fcbdda7bb913f638a973e",
+      "portSha256": "61facbc8670af16694ce8ebdf46d1952f2cc17ccb21fcbdda7bb913f638a973e",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/backends/lemma-chart.ts",
+      "target": "skills/statechart/scripts/lean/backends/lemma-chart.ts",
+      "upstreamSha256": "c90c125007747336a47c49c5c07fdbb414fd77773d7f58f1d526fd92a05472e4",
+      "portSha256": "c90c125007747336a47c49c5c07fdbb414fd77773d7f58f1d526fd92a05472e4",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/backends/mermaid.ts",
+      "target": "skills/statechart/scripts/lean/backends/mermaid.ts",
+      "upstreamSha256": "d199fc34b2d7fe880ccccdfb19c2a27808d9cbbaf9300b5ae84034f369d70e7d",
+      "portSha256": "d199fc34b2d7fe880ccccdfb19c2a27808d9cbbaf9300b5ae84034f369d70e7d",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/backends/proof-chart.ts",
+      "target": "skills/statechart/scripts/lean/backends/proof-chart.ts",
+      "upstreamSha256": "e6655614a47d6319579588899daa59ebb45806721e0d04504b26e12d276de9f3",
+      "portSha256": "e6655614a47d6319579588899daa59ebb45806721e0d04504b26e12d276de9f3",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/backends/report.ts",
+      "target": "skills/statechart/scripts/lean/backends/report.ts",
+      "upstreamSha256": "794fc1df2b7321d6d8f3c3e3879f84b50c29fffbdc7018c91a611d7508fa05c2",
+      "portSha256": "794fc1df2b7321d6d8f3c3e3879f84b50c29fffbdc7018c91a611d7508fa05c2",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/frontends/facts.ts",
+      "target": "skills/statechart/scripts/lean/frontends/facts.ts",
+      "upstreamSha256": "cbeff21342242e5ed0f714e5c3c930ca3dcf40513bdf89bd1b0fa9f5eb505759",
+      "portSha256": "cbeff21342242e5ed0f714e5c3c930ca3dcf40513bdf89bd1b0fa9f5eb505759",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/frontends/view.ts",
+      "target": "skills/statechart/scripts/lean/frontends/view.ts",
+      "upstreamSha256": "deaaf238594b757b95ecf1632411b4b61bf6a34e78421535e839a9fe718e8260",
+      "portSha256": "deaaf238594b757b95ecf1632411b4b61bf6a34e78421535e839a9fe718e8260",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/ir.ts",
+      "target": "skills/statechart/scripts/lean/ir.ts",
+      "upstreamSha256": "98cd1b1ee803e6ff91610e630dd371330571664ae2053c64cf932b6dd84a0503",
+      "portSha256": "98cd1b1ee803e6ff91610e630dd371330571664ae2053c64cf932b6dd84a0503",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/attribute.ts",
+      "target": "skills/statechart/scripts/lean/passes/attribute.ts",
+      "upstreamSha256": "dbe3315db2d3dcb32998dbed0cfeec6bc5360b55dbc3e4fee4c5f12e079176ab",
+      "portSha256": "dbe3315db2d3dcb32998dbed0cfeec6bc5360b55dbc3e4fee4c5f12e079176ab",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/blocks.ts",
+      "target": "skills/statechart/scripts/lean/passes/blocks.ts",
+      "upstreamSha256": "109a3e45ee6f27f986e55ac327a47939615c67b55f8ee4ff9ab7850b58ebfe99",
+      "portSha256": "109a3e45ee6f27f986e55ac327a47939615c67b55f8ee4ff9ab7850b58ebfe99",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/budget.ts",
+      "target": "skills/statechart/scripts/lean/passes/budget.ts",
+      "upstreamSha256": "49869391e08720abb1e75e5dc8ebf1fe83ed83f80d8810d8b6628d10f27cfae9",
+      "portSha256": "49869391e08720abb1e75e5dc8ebf1fe83ed83f80d8810d8b6628d10f27cfae9",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/check.ts",
+      "target": "skills/statechart/scripts/lean/passes/check.ts",
+      "upstreamSha256": "89cae883e2e5592abfff145ad1286c12953d7a5476eb68da747c7fc4d7fc0ace",
+      "portSha256": "89cae883e2e5592abfff145ad1286c12953d7a5476eb68da747c7fc4d7fc0ace",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/contract.ts",
+      "target": "skills/statechart/scripts/lean/passes/contract.ts",
+      "upstreamSha256": "f5ff285e501409e3e7f9b2e36d6ff275e2e2bc2b9f856a9367adf684e0c27911",
+      "portSha256": "f5ff285e501409e3e7f9b2e36d6ff275e2e2bc2b9f856a9367adf684e0c27911",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/fold.ts",
+      "target": "skills/statechart/scripts/lean/passes/fold.ts",
+      "upstreamSha256": "02ad1e9839a7b8cd531311ff4354a63b47537682d9ab142aa010bcc4579ca907",
+      "portSha256": "02ad1e9839a7b8cd531311ff4354a63b47537682d9ab142aa010bcc4579ca907",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/inline.ts",
+      "target": "skills/statechart/scripts/lean/passes/inline.ts",
+      "upstreamSha256": "bbf380d3d6808c8cb728c4f42cfbd8418514903f656916d8ad7a2f01d53d6ba0",
+      "portSha256": "bbf380d3d6808c8cb728c4f42cfbd8418514903f656916d8ad7a2f01d53d6ba0",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/mark.ts",
+      "target": "skills/statechart/scripts/lean/passes/mark.ts",
+      "upstreamSha256": "4516f74b77b0881d1c835daa1d963d8524d270e38c00da0741479d9b0e991a45",
+      "portSha256": "4516f74b77b0881d1c835daa1d963d8524d270e38c00da0741479d9b0e991a45",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/reduce.ts",
+      "target": "skills/statechart/scripts/lean/passes/reduce.ts",
+      "upstreamSha256": "ad0c7405e9362ddc32d609fcefbc290270046bcf693f022ab9e419221de16151",
+      "portSha256": "ad0c7405e9362ddc32d609fcefbc290270046bcf693f022ab9e419221de16151",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/trust.ts",
+      "target": "skills/statechart/scripts/lean/passes/trust.ts",
+      "upstreamSha256": "ca1796c6b94d6ab25025d0b27ea4944973ec24ad4a594fb80a20e507097d848c",
+      "portSha256": "ca1796c6b94d6ab25025d0b27ea4944973ec24ad4a594fb80a20e507097d848c",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/view-lemmas.ts",
+      "target": "skills/statechart/scripts/lean/passes/view-lemmas.ts",
+      "upstreamSha256": "c119f8fcc76dfcf8e0fae348abd44772dd37fdbab710d86725b6eec9a49310f8",
+      "portSha256": "c119f8fcc76dfcf8e0fae348abd44772dd37fdbab710d86725b6eec9a49310f8",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/pipeline.ts",
+      "target": "skills/statechart/scripts/lean/pipeline.ts",
+      "upstreamSha256": "d52436adf46a06c01d14e587a5ef1b2067647927415f82726fb4e6ad44791a2e",
+      "portSha256": "d52436adf46a06c01d14e587a5ef1b2067647927415f82726fb4e6ad44791a2e",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/run.ts",
+      "target": "skills/statechart/scripts/lean/run.ts",
+      "upstreamSha256": "ae42db5267daf109f64c73908bcec379908582862091a34273324303cf148257",
+      "portSha256": "ae42db5267daf109f64c73908bcec379908582862091a34273324303cf148257",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/toolchain.ts",
+      "target": "skills/statechart/scripts/lean/toolchain.ts",
+      "upstreamSha256": "765eb8738cd597b8b07618d121677e96729ccfdb7b9b8e182f0caacfc9add65d",
+      "portSha256": "765eb8738cd597b8b07618d121677e96729ccfdb7b9b8e182f0caacfc9add65d",
+      "kind": "exact"
+    },
+    {
       "source": "skills/statechart/scripts/package.json",
       "target": "skills/statechart/scripts/package.json",
       "upstreamSha256": "2c36842f391275b0f343a38947560adee155fab4a744eacef1e595e9f07c4e3d",
@@ -1268,7 +1422,7 @@
     {
       "source": "skills/statechart/scripts/statechart.ts",
       "target": "skills/statechart/scripts/statechart.ts",
-      "upstreamSha256": "5d5feff7d78204c828a8e30d531d23419234a81a7149dc3e48efb08dd770d6c1",
+      "upstreamSha256": "52c00116bfb1a956882f00923c14c88c560a0fb6989953da746447cae25649a6",
       "portSha256": "1c84d79136dbbc33d322399f0f7056191a46a43e46c185fedec76376075c614c",
       "kind": "adapted"
     },
@@ -3870,6 +4024,468 @@
       "kind": "exact"
     },
     {
+      "source": "skills/statechart/scripts/test/lean-attribute.test.ts",
+      "target": "skills/statechart/scripts/test/lean-attribute.test.ts",
+      "upstreamSha256": "1d47b3c4e09f66a98548466b91dfda90540b278d65ed2563943e6fef0969b74c",
+      "portSha256": "1d47b3c4e09f66a98548466b91dfda90540b278d65ed2563943e6fef0969b74c",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-cli.test.ts",
+      "target": "skills/statechart/scripts/test/lean-cli.test.ts",
+      "upstreamSha256": "e5b12c3cbb50cf60f8dc2cc90060d3623922ee39b0599062d63443228391b067",
+      "portSha256": "e5b12c3cbb50cf60f8dc2cc90060d3623922ee39b0599062d63443228391b067",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean",
+      "target": "skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean",
+      "upstreamSha256": "f75965305bf0eae6b2cf25bce77a2cf56a8b2f795a867f051bcdb189ccdb5703",
+      "portSha256": "f75965305bf0eae6b2cf25bce77a2cf56a8b2f795a867f051bcdb189ccdb5703",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit",
+      "target": "skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit",
+      "upstreamSha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "portSha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json",
+      "target": "skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json",
+      "upstreamSha256": "a82340e6f704788191288fd3427e64d72f80ad4402ececfed8c9587fcefb1a52",
+      "portSha256": "a82340e6f704788191288fd3427e64d72f80ad4402ececfed8c9587fcefb1a52",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd",
+      "upstreamSha256": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+      "portSha256": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd",
+      "upstreamSha256": "66bc702eb4116daf4333edcf721c8a22d20a552c112edaad0f23a95d55d8b643",
+      "portSha256": "66bc702eb4116daf4333edcf721c8a22d20a552c112edaad0f23a95d55d8b643",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/report.md",
+      "target": "skills/statechart/scripts/test/lean-corpus/BranchFold/report.md",
+      "upstreamSha256": "b7b3813baaa966bffe900382ca8a0c19a61166eae798f7a0b0862d152dbc4caa",
+      "portSha256": "b7b3813baaa966bffe900382ca8a0c19a61166eae798f7a0b0862d152dbc4caa",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean",
+      "target": "skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean",
+      "upstreamSha256": "53aae0d03209c54a3d221cb237061f10a0471db462c08714cad9b24039925086",
+      "portSha256": "53aae0d03209c54a3d221cb237061f10a0471db462c08714cad9b24039925086",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/expected.exit",
+      "target": "skills/statechart/scripts/test/lean-corpus/Clean/expected.exit",
+      "upstreamSha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "portSha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/facts.json",
+      "target": "skills/statechart/scripts/test/lean-corpus/Clean/facts.json",
+      "upstreamSha256": "6dc559d07add0d4703001a00825c58301d104ca5e4ea22ff8f33956fde3fa518",
+      "portSha256": "6dc559d07add0d4703001a00825c58301d104ca5e4ea22ff8f33956fde3fa518",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd",
+      "upstreamSha256": "0d62d7ad9d629502ba7754986389338cd33628a6d1600cece882ec7ab3cd6ad1",
+      "portSha256": "0d62d7ad9d629502ba7754986389338cd33628a6d1600cece882ec7ab3cd6ad1",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd",
+      "upstreamSha256": "0452d60b29b8392e2b38cf6afbd10654289db3ebb787b8079c1465fa5645c6c8",
+      "portSha256": "0452d60b29b8392e2b38cf6afbd10654289db3ebb787b8079c1465fa5645c6c8",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/report.md",
+      "target": "skills/statechart/scripts/test/lean-corpus/Clean/report.md",
+      "upstreamSha256": "549810aa2bbdfd4ac72ff3b8f549e485e6466fb658a71336e52bd093f5502103",
+      "portSha256": "549810aa2bbdfd4ac72ff3b8f549e485e6466fb658a71336e52bd093f5502103",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean",
+      "target": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean",
+      "upstreamSha256": "dadaea4efce31360a86c6b286bbb93056699441441849549ff9d58c1aeb8858b",
+      "portSha256": "dadaea4efce31360a86c6b286bbb93056699441441849549ff9d58c1aeb8858b",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit",
+      "target": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit",
+      "upstreamSha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "portSha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json",
+      "target": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json",
+      "upstreamSha256": "a4406ac1604aec18728995821d7e5bea5f6604f819bb8a31d3531a9f2178e709",
+      "portSha256": "a4406ac1604aec18728995821d7e5bea5f6604f819bb8a31d3531a9f2178e709",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd",
+      "upstreamSha256": "21b4f82bd00ccfff8ed7732d4ad34b3dc952d105085fc193c43592197e375a90",
+      "portSha256": "21b4f82bd00ccfff8ed7732d4ad34b3dc952d105085fc193c43592197e375a90",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd",
+      "upstreamSha256": "64c2568b90949e5a503a228cf747a1684bb2b1b0e00008280b472eefd4ef8c01",
+      "portSha256": "64c2568b90949e5a503a228cf747a1684bb2b1b0e00008280b472eefd4ef8c01",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md",
+      "target": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md",
+      "upstreamSha256": "250e861134f2c08c1bf69c1c0e3bb69002ac71c90a1c771d46fed38da0db63f3",
+      "portSha256": "250e861134f2c08c1bf69c1c0e3bb69002ac71c90a1c771d46fed38da0db63f3",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean",
+      "target": "skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean",
+      "upstreamSha256": "269f41e897aead427f85a963b51d745c660ac2a9820233d60fd2151f563a4919",
+      "portSha256": "269f41e897aead427f85a963b51d745c660ac2a9820233d60fd2151f563a4919",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit",
+      "target": "skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit",
+      "upstreamSha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "portSha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json",
+      "target": "skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json",
+      "upstreamSha256": "94b51a4730c819a22ec856b43cc2dbd8dac06c7165b23ead0a1d38b2305a6de7",
+      "portSha256": "94b51a4730c819a22ec856b43cc2dbd8dac06c7165b23ead0a1d38b2305a6de7",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd",
+      "upstreamSha256": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+      "portSha256": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd",
+      "upstreamSha256": "24606913213762943b3f1389da34d84f86a032aeaf452ec0797bcca9aa971d04",
+      "portSha256": "24606913213762943b3f1389da34d84f86a032aeaf452ec0797bcca9aa971d04",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/report.md",
+      "target": "skills/statechart/scripts/test/lean-corpus/EquationArms/report.md",
+      "upstreamSha256": "efdf8f59e2de22c6a099f82deeca86e8a5c553011361115b343c2d81e672301d",
+      "portSha256": "efdf8f59e2de22c6a099f82deeca86e8a5c553011361115b343c2d81e672301d",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean",
+      "target": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean",
+      "upstreamSha256": "d61491532c67098e4034a3c617c6595d0866a61ddd3a6e358ac61eab2170393c",
+      "portSha256": "d61491532c67098e4034a3c617c6595d0866a61ddd3a6e358ac61eab2170393c",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit",
+      "target": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit",
+      "upstreamSha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "portSha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json",
+      "target": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json",
+      "upstreamSha256": "eea7b072dce25abb07d9123ddf50baed523da2e8c7a1b2f6fb691d6447dd070c",
+      "portSha256": "eea7b072dce25abb07d9123ddf50baed523da2e8c7a1b2f6fb691d6447dd070c",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd",
+      "upstreamSha256": "5f0374849709cb115bbf10d3a07f168eefb8a01536c37e2d1c614c281e193e05",
+      "portSha256": "5f0374849709cb115bbf10d3a07f168eefb8a01536c37e2d1c614c281e193e05",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd",
+      "upstreamSha256": "11f365ed65a15db04fe476df46f2916bd4706714e3c58b26382f6a95e4ee9d5c",
+      "portSha256": "11f365ed65a15db04fe476df46f2916bd4706714e3c58b26382f6a95e4ee9d5c",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md",
+      "target": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md",
+      "upstreamSha256": "7158dfb17ecf56712e4413f950f79911b0cf931fdaa89830de15db54b42d2b91",
+      "portSha256": "7158dfb17ecf56712e4413f950f79911b0cf931fdaa89830de15db54b42d2b91",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean",
+      "target": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean",
+      "upstreamSha256": "f6ea3ac328fc2878a9a9d5faf06ece1efde91cf4f80104d99df6974002e96c59",
+      "portSha256": "f6ea3ac328fc2878a9a9d5faf06ece1efde91cf4f80104d99df6974002e96c59",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit",
+      "target": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit",
+      "upstreamSha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "portSha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json",
+      "target": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json",
+      "upstreamSha256": "468fed97e7a0c5227a5f4a0eaf9193d42130033e5bca1b34423354708a6c1ab6",
+      "portSha256": "468fed97e7a0c5227a5f4a0eaf9193d42130033e5bca1b34423354708a6c1ab6",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd",
+      "upstreamSha256": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+      "portSha256": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd",
+      "upstreamSha256": "edbb3aeffbf4ac61006a0185cdd1d957b4e57afdc1174f8cc7d642f6f52fa967",
+      "portSha256": "edbb3aeffbf4ac61006a0185cdd1d957b4e57afdc1174f8cc7d642f6f52fa967",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md",
+      "target": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md",
+      "upstreamSha256": "9af8f3004d42413eecbda96e2637a3eef3ad415c5327d666c3edad8e31f08afd",
+      "portSha256": "9af8f3004d42413eecbda96e2637a3eef3ad415c5327d666c3edad8e31f08afd",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean",
+      "target": "skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean",
+      "upstreamSha256": "1af31b0a53e7ac75b8cf363cf27ad18818c1ce4e870bd76a1ee2cfe71f01ee2e",
+      "portSha256": "1af31b0a53e7ac75b8cf363cf27ad18818c1ce4e870bd76a1ee2cfe71f01ee2e",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit",
+      "target": "skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit",
+      "upstreamSha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "portSha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/facts.json",
+      "target": "skills/statechart/scripts/test/lean-corpus/Mutual/facts.json",
+      "upstreamSha256": "344a485cf2c17282c61fed675db0b4b417ba90682755919583ce9be942913a6e",
+      "portSha256": "344a485cf2c17282c61fed675db0b4b417ba90682755919583ce9be942913a6e",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd",
+      "upstreamSha256": "2f4f33fe078c581a11d0665a5d97c92b324e99356aabdedc2ea0c6c1439af6bf",
+      "portSha256": "2f4f33fe078c581a11d0665a5d97c92b324e99356aabdedc2ea0c6c1439af6bf",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd",
+      "upstreamSha256": "2bf12895f873e729a699b32e31da8352e2575842c7716c4d8f53514976cf461a",
+      "portSha256": "2bf12895f873e729a699b32e31da8352e2575842c7716c4d8f53514976cf461a",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/report.md",
+      "target": "skills/statechart/scripts/test/lean-corpus/Mutual/report.md",
+      "upstreamSha256": "b67d7a57f4809add4d8e33c1e89d76959af42922afcc77a8d3039d33c0c21d09",
+      "portSha256": "b67d7a57f4809add4d8e33c1e89d76959af42922afcc77a8d3039d33c0c21d09",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean",
+      "target": "skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean",
+      "upstreamSha256": "54f4b7144282b9a07cd2d789a07b2d3d73219460a03010c5bfbb4920a599665c",
+      "portSha256": "54f4b7144282b9a07cd2d789a07b2d3d73219460a03010c5bfbb4920a599665c",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit",
+      "target": "skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit",
+      "upstreamSha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "portSha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json",
+      "target": "skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json",
+      "upstreamSha256": "3a78309d07368054e08ee9f975cf9f97e089f85cfe8c963d89232f94ec7ea916",
+      "portSha256": "3a78309d07368054e08ee9f975cf9f97e089f85cfe8c963d89232f94ec7ea916",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd",
+      "upstreamSha256": "8db6b8334ec1b07b0be9f4c71e0e88cb341a8241f7e7af6538ef1ccd595a8370",
+      "portSha256": "8db6b8334ec1b07b0be9f4c71e0e88cb341a8241f7e7af6538ef1ccd595a8370",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd",
+      "upstreamSha256": "29a5b6c8065a45016cd31746b3ef78b4f07be0e09c2ec7e53b77786664194c98",
+      "portSha256": "29a5b6c8065a45016cd31746b3ef78b4f07be0e09c2ec7e53b77786664194c98",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md",
+      "target": "skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md",
+      "upstreamSha256": "a6a5ca2ebb11dd2be54cb411b73eb8c3b355c930a4fc1736e788c54b96d89939",
+      "portSha256": "a6a5ca2ebb11dd2be54cb411b73eb8c3b355c930a4fc1736e788c54b96d89939",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean",
+      "target": "skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean",
+      "upstreamSha256": "755cd2fba4d7c25fba68e83b75273cc84207c11302bb0016b8696adf20163164",
+      "portSha256": "755cd2fba4d7c25fba68e83b75273cc84207c11302bb0016b8696adf20163164",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit",
+      "target": "skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit",
+      "upstreamSha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "portSha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/facts.json",
+      "target": "skills/statechart/scripts/test/lean-corpus/TermMode/facts.json",
+      "upstreamSha256": "1dcdf0d00cb9da6cd2a0e01e4e43a2b1548c83f9d89acf1ed94ed7ab1269b8ff",
+      "portSha256": "1dcdf0d00cb9da6cd2a0e01e4e43a2b1548c83f9d89acf1ed94ed7ab1269b8ff",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd",
+      "upstreamSha256": "8d1d4942fe8908637c9baa8974b1f7b69be1adb20660738f9394f7584639b747",
+      "portSha256": "8d1d4942fe8908637c9baa8974b1f7b69be1adb20660738f9394f7584639b747",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/report.md",
+      "target": "skills/statechart/scripts/test/lean-corpus/TermMode/report.md",
+      "upstreamSha256": "87b39fc5472c2b9dffca1ab99d63291bf2d89bfe1d18d86d3146d2c977ae4143",
+      "portSha256": "87b39fc5472c2b9dffca1ab99d63291bf2d89bfe1d18d86d3146d2c977ae4143",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean",
+      "target": "skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean",
+      "upstreamSha256": "badd9631cbeb1444946630c24f55b10427714e7c3068a3714001982d3b9ca499",
+      "portSha256": "badd9631cbeb1444946630c24f55b10427714e7c3068a3714001982d3b9ca499",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit",
+      "target": "skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit",
+      "upstreamSha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "portSha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json",
+      "target": "skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json",
+      "upstreamSha256": "60eab0c02c3ef3b40bfa5c9150bdd3b884319f1cf40078ba237e8c83586d1690",
+      "portSha256": "60eab0c02c3ef3b40bfa5c9150bdd3b884319f1cf40078ba237e8c83586d1690",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd",
+      "upstreamSha256": "d3bc8088575f93962e55d28c66e0936f4048566e1d855267b635270965a13fd4",
+      "portSha256": "d3bc8088575f93962e55d28c66e0936f4048566e1d855267b635270965a13fd4",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd",
+      "target": "skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd",
+      "upstreamSha256": "d80609eefe9918bbbdbcde8f2d184c6b599c1ff45d4734e190a1a6d93a1a4fd8",
+      "portSha256": "d80609eefe9918bbbdbcde8f2d184c6b599c1ff45d4734e190a1a6d93a1a4fd8",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/report.md",
+      "target": "skills/statechart/scripts/test/lean-corpus/WithSorry/report.md",
+      "upstreamSha256": "fcc0e88539c33834c4db59c54851fd92e930f6cf54fe48c3ed4fc62341e4adfe",
+      "portSha256": "fcc0e88539c33834c4db59c54851fd92e930f6cf54fe48c3ed4fc62341e4adfe",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-deps.test.ts",
+      "target": "skills/statechart/scripts/test/lean-deps.test.ts",
+      "upstreamSha256": "9cd77c18d07ef598642835e45542ade78988b206ecdad5520ffda0bc8e78527f",
+      "portSha256": "9cd77c18d07ef598642835e45542ade78988b206ecdad5520ffda0bc8e78527f",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-live.test.ts",
+      "target": "skills/statechart/scripts/test/lean-live.test.ts",
+      "upstreamSha256": "22dbeea6bbfb9c1c14e077d6c41af0e978ac61526157725472fb037c304b0121",
+      "portSha256": "22dbeea6bbfb9c1c14e077d6c41af0e978ac61526157725472fb037c304b0121",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-render.test.ts",
+      "target": "skills/statechart/scripts/test/lean-render.test.ts",
+      "upstreamSha256": "7dc81448fcf93cd6d73b65158813f7e964cd0ddb54faa684572ffd6dfe0a8576",
+      "portSha256": "7dc81448fcf93cd6d73b65158813f7e964cd0ddb54faa684572ffd6dfe0a8576",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-steps.test.ts",
+      "target": "skills/statechart/scripts/test/lean-steps.test.ts",
+      "upstreamSha256": "0b69522214bef8a7fc7c40f3db13d8e3764498d0aef2ce85ae11056f29766497",
+      "portSha256": "0b69522214bef8a7fc7c40f3db13d8e3764498d0aef2ce85ae11056f29766497",
+      "kind": "exact"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-view.test.ts",
+      "target": "skills/statechart/scripts/test/lean-view.test.ts",
+      "upstreamSha256": "a61ac178d51a68ba70cd1d81e7a8c09416f539c04767df6759037b2d72594443",
+      "portSha256": "a61ac178d51a68ba70cd1d81e7a8c09416f539c04767df6759037b2d72594443",
+      "kind": "exact"
+    },
+    {
       "source": "skills/statechart/scripts/test/messages.test.ts",
       "target": "skills/statechart/scripts/test/messages.test.ts",
       "upstreamSha256": "70dc23d0a9c76e9949f052c8f426d35463a1416aca2457d09de544654d0f5721",
@@ -3879,9 +4495,9 @@
     {
       "source": "skills/statechart/scripts/test/pipeline.test.ts",
       "target": "skills/statechart/scripts/test/pipeline.test.ts",
-      "upstreamSha256": "0f091c3e6e104fd545e113ad437df8d4856618a775073a37d41050ebf663e479",
+      "upstreamSha256": "e2f6bc9809abad6036bf9993ab423150e04a4f6e57d0c9d02bddc6099a316803",
       "portSha256": "e2f6bc9809abad6036bf9993ab423150e04a4f6e57d0c9d02bddc6099a316803",
-      "kind": "adapted"
+      "kind": "exact"
     },
     {
       "source": "skills/statechart/scripts/test/plain-tlc.test.ts",
@@ -3921,9 +4537,9 @@
     {
       "source": "skills/statechart/scripts/worker.ts",
       "target": "skills/statechart/scripts/worker.ts",
-      "upstreamSha256": "1f18ed5ef806982e05e8a40fc217e88257700b28b63cb4acbd647872f85f782b",
+      "upstreamSha256": "9a2ef071a41d68a93d67b4723558307d09bfbf9ff7c17591d5d797710a589f58",
       "portSha256": "9a2ef071a41d68a93d67b4723558307d09bfbf9ff7c17591d5d797710a589f58",
-      "kind": "adapted"
+      "kind": "exact"
     },
     {
       "source": "skills/swarm/SKILL.md",

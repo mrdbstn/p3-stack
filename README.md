@@ -2,11 +2,11 @@
 
 A maintained T3 Code adaptation of [Lauren Tan's pstack](https://github.com/backnotprop/pstack), forked from [uzairansaruzi/p3-stack](https://github.com/uzairansaruzi/p3-stack).
 
-The reviewed mirror baseline is pstack **0.15.48**, commit `9dd340887a043aa1da07a0d5c4e6918bbb3a02a0`. All **59 skills**, **24 principles**, and **22 playbooks** are included. Principles stay exact. T3 adaptations and all **575 imported-file hashes** are recorded in [PORTING.md](PORTING.md) and [upstream.lock.json](upstream.lock.json). [The source review](maintenance/cursor-0.15.48-review.md) covers Reframe and explicit-invocation metadata.
+The reviewed mirror baseline is pstack **0.15.49**, commit `3d02484fd5f14d624160d7b07cefbffd5e667550`. All **59 skills**, **24 principles**, and **22 playbooks** are included. Principles stay exact. T3 adaptations and all **663 imported-file hashes** are recorded in [PORTING.md](PORTING.md) and [upstream.lock.json](upstream.lock.json). [The source review](maintenance/cursor-0.15.49-review.md) covers Lean proof charts and their verification boundaries.
 
 pstack helps agents write less, higher quality code through deliberate design, independent review, and proof on the real application. Use individual skills when you need them, or let `/p3-mode` route rigorous work.
 
-This review branch prepares the author's **0.15.49 Lean 4 statechart support** at `4d5593ed7f5d978ab643800443aad3d8c131d289` while the standalone mirror remains 0.15.48. It is a candidate, not a recorded mirror import. The 94-file author delta, including 88 new exact files, is inventoried in [the candidate record](maintenance/cursor-0.15.49-candidate.json); [the review](maintenance/cursor-0.15.49-review.md) explains the pending mirror reconciliation and verification limits.
+`/statechart` checks TLA+ models or Lean 4 proofs and produces Mermaid charts. Lean checks require v4.34.1 and report unproven gaps, failing steps, native computation and custom axioms. The charts support review; they do not replace a separate build or axiom verification gate.
 
 Compatibility tracks **stable T3 Code v0.1.13**, pinned in [t3-runtime.lock.json](t3-runtime.lock.json). Nightly-only functionality stays optional. Runtime capabilities must still be checked for the installed app/provider combination. The runtime contract covers reported execution models, model-family diversity and Arena's different-vendor judge, scoped history pagination/search, native PR/CI tools with current-head pins, watch results and push-hook approval notes, provider mode restrictions, multi-repository isolation limits, optional structured outputs and fresh-session scheduling, and private secret handoff. Beta Workflows do not replace the source's existing playbooks.
 

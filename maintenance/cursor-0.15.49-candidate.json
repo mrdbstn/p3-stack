@@ -3,9 +3,10 @@
   "commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
   "version": "0.15.49",
   "reviewedAt": "2026-11-29",
-  "status": "candidate-awaiting-standalone-mirror",
-  "recordedMirrorBaseline": "9dd340887a043aa1da07a0d5c4e6918bbb3a02a0",
-  "scope": "Author-only delta; 88 new files are candidates outside the unchanged 575-file mirror inventory. Not a recorded mirror import.",
+  "status": "mirror-reconciled",
+  "mirrorReviewedAt": "2026-11-30",
+  "recordedMirrorBaseline": "3d02484fd5f14d624160d7b07cefbffd5e667550",
+  "scope": "Reviewed author delta, reconciled with standalone mirror 0.15.49. All 88 additions match; help has the same changed row with existing mirror harness wording. Complete mirror inventory is in upstream.lock.json.",
   "files": [
     {
       "source": "pstack/skills/poteto-help/SKILL.md",
