@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/backnotprop/pstack",
-  "commit": "3d02484fd5f14d624160d7b07cefbffd5e667550",
-  "version": "0.15.49",
+  "commit": "a9eca6cadf8a4f78eae1e8979bee5570e3ed89fd",
+  "version": "0.15.50",
   "scope": "All skills and bundled support files. Harness-neutral principles stay exact. See PORTING.md for reviewed T3 adaptations.",
   "files": [
     {
@@ -1051,8 +1051,8 @@
     {
       "source": "skills/statechart/SKILL.md",
       "target": "skills/statechart/SKILL.md",
-      "upstreamSha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
-      "portSha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
+      "upstreamSha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
+      "portSha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
       "kind": "exact"
     },
     {
@@ -1065,8 +1065,8 @@
     {
       "source": "skills/statechart/references/render.md",
       "target": "skills/statechart/references/render.md",
-      "upstreamSha256": "f2f97456246a8ee2d06e2999b347248dd9697ead0b73be3d30030eefad1e1a9b",
-      "portSha256": "f2f97456246a8ee2d06e2999b347248dd9697ead0b73be3d30030eefad1e1a9b",
+      "upstreamSha256": "bc96fbf39d013fd8f580fba0a3a4edd49e939bf7e9c03f4f045cb6d13d897f84",
+      "portSha256": "bc96fbf39d013fd8f580fba0a3a4edd49e939bf7e9c03f4f045cb6d13d897f84",
       "kind": "exact"
     },
     {
