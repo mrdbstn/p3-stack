@@ -401,7 +401,7 @@
       "source": "skills/poteto-mode/playbooks/eval.md",
       "target": "skills/p3-mode/playbooks/eval.md",
       "upstreamSha256": "bec8496f895b725ba9b6d207fe16a51518f1dc8f56fd7fb128425e72962e3eff",
-      "portSha256": "b0820b84d28219bddc05fec1147d29b30f5b66bad0d34d212bb7a90e6fbdf4c6",
+      "portSha256": "e4f7caa201e826258f36979b4b2d352647ca1d91d029a35908796fa1022c7c1a",
       "kind": "adapted"
     },
     {
