@@ -2,7 +2,7 @@
 
 This fork preserves pstack's engineering behavior and adapts its harness mechanics to T3 Code. The source is the standalone backnotprop/pstack mirror of Lauren Tan's cursor/plugins/pstack. `upstream.lock.json` records the reviewed source commit, version, every imported skill/support file, and hashes before and after adaptation.
 
-All 59 upstream skills and 22 playbooks are included. The 24 principle skills and their imported policy metadata are byte-equivalent after newline normalization, including the 14 bodies shortened by upstream in 0.15.43. The only entry-point renames are poteto-mode to p3-mode, poteto-help to p3-help, and setup-pstack to setup-p3. Do not shorten a source rule just to make the port smaller.
+All 60 upstream skills and 22 playbooks are included. The 24 principle skills and their imported policy metadata are byte-equivalent after newline normalization, including the 14 bodies shortened by upstream in 0.15.43. The only entry-point renames are poteto-mode to p3-mode, poteto-help to p3-help, and setup-pstack to setup-p3. Do not shorten a source rule just to make the port smaller.
 
 ## Reviewed adaptations
 
@@ -34,6 +34,8 @@ Mirror 0.15.46 also includes the watcher fix from its PR #24. Preserve its exclu
 The root `agents/` files are retained from the original port for source compatibility, but installed skills use their own bundled references. The standalone mirror's guide, marketing assets, Cursor plugin registration, and Benny automation package are outside this skills port's scope.
 
 ## Compatibility evidence
+
+Reviewed 0.15.51 adds no-prose, its exact explicit-only policy metadata, help routes/recipes and stronger Eval controls. Preserve enforced-before-deleted operational guardrails, the concise audit stop, three fresh A/B/C replicates, preregistered pruning, deterministic-first grading, matched/negative controls, ablations, variance reporting, counterbalanced judging, contamination audits and intention-to-treat totals. Adapt provider folder inventory, bundled paths, catalog models, async isolated delegates and complete scoped T3 activity reads. Inventory is 665 files, 60 skills, 22 playbooks, 24 exact principles and 59 exact imported policy files. No compiler or toolchain change. See [the source review](maintenance/cursor-0.15.51-review.md).
 
 Reviewed 0.15.50 changes only the statechart skill and rendering prose, imported exactly after LF normalization. Preserve its simplification, explicit temporary Lake-package copy, full versus partial failure marks, hidden-step handoff, Lean soundness/exit gates, real-code bug replay, and CSS placement inside the root SVG element. No compiler, tests, CSS rules or T3 mechanics change. Inventory stays at 663 files, with 59 skills, 22 playbooks and 24 exact principles. See [the source review](maintenance/cursor-0.15.50-review.md).
 
