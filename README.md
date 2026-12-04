@@ -2,7 +2,7 @@
 
 A maintained T3 Code adaptation of [Lauren Tan's pstack](https://github.com/backnotprop/pstack), forked from [uzairansaruzi/p3-stack](https://github.com/uzairansaruzi/p3-stack).
 
-The reviewed mirror baseline is pstack **0.15.50**, commit `a9eca6cadf8a4f78eae1e8979bee5570e3ed89fd`. All **59 skills**, **24 principles**, and **22 playbooks** are included. Principles stay exact. T3 adaptations and all **663 imported-file hashes** are recorded in [PORTING.md](PORTING.md) and [upstream.lock.json](upstream.lock.json). [The current source review](maintenance/cursor-0.15.50-review.md) covers the clearer statechart instructions; [the Lean compiler review](maintenance/cursor-0.15.49-review.md) records its proof and verification boundaries.
+The reviewed mirror baseline is pstack **0.15.51**, commit `c3fd8951cf011a176f0885005688110bc66e4f8d`. All **60 skills**, **24 principles**, and **22 playbooks** are included. Principles stay exact. T3 adaptations and all **665 imported-file hashes** are recorded in [PORTING.md](PORTING.md) and [upstream.lock.json](upstream.lock.json). [The current source review](maintenance/cursor-0.15.51-review.md) covers `/no-prose` and the stronger eval controls; [the Lean compiler review](maintenance/cursor-0.15.49-review.md) records its proof and verification boundaries.
 
 pstack helps agents write less, higher quality code through deliberate design, independent review, and proof on the real application. Use individual skills when you need them, or let `/p3-mode` route rigorous work.
 

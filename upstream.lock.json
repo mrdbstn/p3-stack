@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/backnotprop/pstack",
-  "commit": "a9eca6cadf8a4f78eae1e8979bee5570e3ed89fd",
-  "version": "0.15.50",
+  "commit": "c3fd8951cf011a176f0885005688110bc66e4f8d",
+  "version": "0.15.51",
   "scope": "All skills and bundled support files. Harness-neutral principles stay exact. See PORTING.md for reviewed T3 adaptations.",
   "files": [
     {
@@ -300,10 +300,24 @@
       "kind": "exact"
     },
     {
+      "source": "skills/no-prose/SKILL.md",
+      "target": "skills/no-prose/SKILL.md",
+      "upstreamSha256": "fc56b2e89b5d626b87a184a9bb3c10103dd1f6803527329074302498b10f07d7",
+      "portSha256": "2ff75f6b04bfdf3d07a5bf07f361f3ecc96902b1091c81e3615e90b740d16bdb",
+      "kind": "adapted"
+    },
+    {
+      "source": "skills/no-prose/agents/openai.yaml",
+      "target": "skills/no-prose/agents/openai.yaml",
+      "upstreamSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+      "portSha256": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+      "kind": "exact"
+    },
+    {
       "source": "skills/poteto-help/SKILL.md",
       "target": "skills/p3-help/SKILL.md",
-      "upstreamSha256": "7f70009400280057a4d2d2f354a44afe8a39b77ecadda8cceb1a2ec5d80fb86f",
-      "portSha256": "25697d5b63deb2b1fa540ea19f6af4ef099c1f67960ea46e0b23ee61188a0b99",
+      "upstreamSha256": "ea88011d3c94ffacba4c106ce7b7d27a0b2f1d5582fcee5dafd1728a407a8117",
+      "portSha256": "10095c19e8208bb5388b0b8e857f2fe097e6aa71c516cc2117815c8ad829cb76",
       "kind": "adapted"
     },
     {
@@ -323,8 +337,8 @@
     {
       "source": "skills/poteto-help/references/recipes.md",
       "target": "skills/p3-help/references/recipes.md",
-      "upstreamSha256": "7ebe6af22f28954ca7357c5e8238ef832d8391b3c75e9cc011bf140f1fa3db56",
-      "portSha256": "c5f2a4df80974b5725db08fe20b4f828bd7b0be49e08abd3605c7b92f2551a8b",
+      "upstreamSha256": "cad32f125e318b0cb4b1db5fa66a0229d74d857ec90ff4e97ec40ce3e5872757",
+      "portSha256": "eb56d67487ade0f77377267a48e30826a48028aac1bcc4c606930bf59a8eed65",
       "kind": "adapted"
     },
     {
@@ -386,8 +400,8 @@
     {
       "source": "skills/poteto-mode/playbooks/eval.md",
       "target": "skills/p3-mode/playbooks/eval.md",
-      "upstreamSha256": "22fe1e4cecc47c5037c0ea7a6c58081ec812729f92d4fb4cab6f3ad0fc30a498",
-      "portSha256": "182be191cc124dffe87d099b18d79d326acd82d63dc6ea2e34aea306b018ac27",
+      "upstreamSha256": "bec8496f895b725ba9b6d207fe16a51518f1dc8f56fd7fb128425e72962e3eff",
+      "portSha256": "b0820b84d28219bddc05fec1147d29b30f5b66bad0d34d212bb7a90e6fbdf4c6",
       "kind": "adapted"
     },
     {
