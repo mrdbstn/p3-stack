@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/backnotprop/pstack",
-  "commit": "c3fd8951cf011a176f0885005688110bc66e4f8d",
+  "commit": "0ee0b4e6e8f38209605c4c01c94259304b45fd5d",
   "version": "0.15.51",
   "scope": "All skills and bundled support files. Harness-neutral principles stay exact. See PORTING.md for reviewed T3 adaptations.",
   "files": [
@@ -344,7 +344,7 @@
     {
       "source": "skills/poteto-mode/SKILL.md",
       "target": "skills/p3-mode/SKILL.md",
-      "upstreamSha256": "6bf6de6c221cc246f97f351b2ac1ba616a4dcd3723c4b7fcea06f5315e23e466",
+      "upstreamSha256": "e002bc6a9db3ea53049f32d885cf250fab76f78bbe616814dbda8777af881795",
       "portSha256": "e46e1fcdf53cb744a55ed4e5e2233201e726ef4b1fd360b14204e07969039492",
       "kind": "adapted"
     },
@@ -436,7 +436,7 @@
       "source": "skills/poteto-mode/playbooks/opening-a-pr.md",
       "target": "skills/p3-mode/playbooks/opening-a-pr.md",
       "upstreamSha256": "a14cf04833cd6a3eb899fb8814759c937294d0faa3da1ef09d568f45002026b4",
-      "portSha256": "f6dc9be2c80b045917c26677384dcd0ede46854a5d62d67be8dc8d7b2cff616f",
+      "portSha256": "e8e6354fbe5f87b7216198cf650af55676b05fd6a0da691d63bd98abdd5beb09",
       "kind": "adapted"
     },
     {

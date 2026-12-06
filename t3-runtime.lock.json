@@ -1,25 +1,25 @@
 {
   "repository": "https://github.com/pingdotgg/t3code",
-  "tag": "v0.1.13",
-  "commit": "bc0f04da94f64b5e487c598761a43b4cf06b2ac9",
-  "reviewedAt": "2026-11-27",
+  "tag": "v0.1.14",
+  "commit": "c0eed7328db2609e5a535be704e90638aef1c111",
+  "reviewedAt": "2026-12-06",
   "scope": "Reviewed stable orchestration, scheduling, PR, thread and project tools, plus workspace and structured-output types in orchestrationV2; live provider behavior is not established by these hashes.",
   "files": [
     {
       "path": "packages/contracts/src/orchestratorMcp.ts",
-      "sha256": "e6b184c3e35bddc891cce3b2d880d6691068195daf9991a50e56eabf2d956350"
+      "sha256": "8cd7d3ca36fe1af357f94b1bda1c130e4abdc966eac3e0b28088994c6466d7ea"
     },
     {
       "path": "packages/contracts/src/scheduledTask.ts",
-      "sha256": "09e51db1aaed32cb5084ea38a1d3051b7d5f9a4aace4442f0051b33b98267cb4"
+      "sha256": "292f144991ad0952f2e80cb0f4ddb5aca94fdde60a5920a7e2652258186b4409"
     },
     {
       "path": "apps/server/src/mcp/toolkits/orchestrator/tools.ts",
-      "sha256": "268bd452f1a6be9b0342a9ebab465193985a98527dea97a92ca0c06fc47a0531"
+      "sha256": "5152cdbbbbd582ada55f332b3298ad2266dd1e65eec60e8075e5a40556644ec8"
     },
     {
       "path": "apps/server/src/mcp/toolkits/pullRequests/tools.ts",
-      "sha256": "a9d300beb83eef6ad9a93b6d69f1bf42523031a5ba66c24f9fa739eb12240832"
+      "sha256": "27e42e89c511b45d6774fb4672f0cf781d331ba8f3aa0e3c9cc81d0022349bf9"
     },
     {
       "path": "apps/server/src/mcp/toolkits/thread/tools.ts",
@@ -27,11 +27,11 @@
     },
     {
       "path": "apps/server/src/mcp/toolkits/project/tools.ts",
-      "sha256": "ccfc7e421032d62e2849b67a495c49776b46e7bec5bf0424d7caf0ac031afca1"
+      "sha256": "c383246fb1ac6ca7ca1f21080140a60f26af74ae376ac149fc9ec53da9e72264"
     },
     {
       "path": "packages/contracts/src/orchestrationV2.ts",
-      "sha256": "84dc805b77a850d81ff99e67df410b8b0581b904c39afdb80cb8c9676af46fe4"
+      "sha256": "40dc001bbb097b0e1804f287bdd1443f312e8e2da0d75921d3f947f5d9109e9f"
     }
   ]
 }
