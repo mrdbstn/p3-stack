@@ -1,8 +1,8 @@
 {
   "repository": "https://github.com/pingdotgg/t3code",
-  "tag": "v0.1.14",
-  "commit": "c0eed7328db2609e5a535be704e90638aef1c111",
-  "reviewedAt": "2026-12-06",
+  "tag": "v0.1.15",
+  "commit": "4a68c84103da3859d8b363a009216590b1b795ed",
+  "reviewedAt": "2026-12-08",
   "scope": "Reviewed stable orchestration, scheduling, PR, thread and project tools, plus workspace and structured-output types in orchestrationV2; live provider behavior is not established by these hashes.",
   "files": [
     {
@@ -19,11 +19,11 @@
     },
     {
       "path": "apps/server/src/mcp/toolkits/pullRequests/tools.ts",
-      "sha256": "27e42e89c511b45d6774fb4672f0cf781d331ba8f3aa0e3c9cc81d0022349bf9"
+      "sha256": "6f83d88e5299ac7e0277cbcc65d1c731958278048efd22811b14e3211a22b7c8"
     },
     {
       "path": "apps/server/src/mcp/toolkits/thread/tools.ts",
-      "sha256": "cdfc21f28d996da13d16a5c0a9c16bc9c39a73f6cf0474e8a0f445214ee2a580"
+      "sha256": "1cd2efa3ab5f2bce6565b1c511e3a355d9134de5b64e66e1b348be865e0708ae"
     },
     {
       "path": "apps/server/src/mcp/toolkits/project/tools.ts",
@@ -31,7 +31,7 @@
     },
     {
       "path": "packages/contracts/src/orchestrationV2.ts",
-      "sha256": "40dc001bbb097b0e1804f287bdd1443f312e8e2da0d75921d3f947f5d9109e9f"
+      "sha256": "b24c91d37068a710da0c5755bef235dc09abd71a386609b40f8aed65f92dcec8"
     }
   ]
 }

@@ -443,7 +443,7 @@
       "source": "skills/poteto-mode/playbooks/pause-safely.md",
       "target": "skills/p3-mode/playbooks/pause-safely.md",
       "upstreamSha256": "77968cfe5f4a71a8cd33e0ae8ffcdbd88dd693a212c240457773e6c40c96c21d",
-      "portSha256": "63b213adcf2e5439c8e0c97098968e654c0ea733611e979011a23a30a0d84119",
+      "portSha256": "aa6a4d5918df36e6673d1129ec66c8c247a80728c992e04db5b5d96b02eda542",
       "kind": "adapted"
     },
     {
