@@ -1,37 +1,37 @@
 {
   "repository": "https://github.com/pingdotgg/t3code",
-  "tag": "v0.1.15",
-  "commit": "4a68c84103da3859d8b363a009216590b1b795ed",
-  "reviewedAt": "2026-12-08",
+  "tag": "v0.1.16",
+  "commit": "64fe9a63cd58b36bf61ef950796c1a2f7fcfcbff",
+  "reviewedAt": "2026-12-13",
   "scope": "Reviewed stable orchestration, scheduling, PR, thread and project tools, plus workspace and structured-output types in orchestrationV2; live provider behavior is not established by these hashes.",
   "files": [
     {
       "path": "packages/contracts/src/orchestratorMcp.ts",
-      "sha256": "8cd7d3ca36fe1af357f94b1bda1c130e4abdc966eac3e0b28088994c6466d7ea"
+      "sha256": "f2f0cc43136829debf0f2336857825ccdd5aa24da5ae91edd7b8657e5bc77a9a"
     },
     {
       "path": "packages/contracts/src/scheduledTask.ts",
-      "sha256": "292f144991ad0952f2e80cb0f4ddb5aca94fdde60a5920a7e2652258186b4409"
+      "sha256": "9d81c7955f0f2e17bccdabcd12dfcb8bc6eb157814a9e1eaee2c1dc8f18d84e2"
     },
     {
       "path": "apps/server/src/mcp/toolkits/orchestrator/tools.ts",
-      "sha256": "5152cdbbbbd582ada55f332b3298ad2266dd1e65eec60e8075e5a40556644ec8"
+      "sha256": "ed0cdb33989a6b0a17f91964585508ae82b8fc80d6af337fdec2718168513e1f"
     },
     {
       "path": "apps/server/src/mcp/toolkits/pullRequests/tools.ts",
-      "sha256": "6f83d88e5299ac7e0277cbcc65d1c731958278048efd22811b14e3211a22b7c8"
+      "sha256": "7ad471ad6f2570fe8f61eb0d9351fffcaddb6929152920cb6841670171f84cfa"
     },
     {
       "path": "apps/server/src/mcp/toolkits/thread/tools.ts",
-      "sha256": "1cd2efa3ab5f2bce6565b1c511e3a355d9134de5b64e66e1b348be865e0708ae"
+      "sha256": "370d36f8a8dbd49296bd3f90b90f7df79cd9e0231f12a45f78b1995cef361db8"
     },
     {
       "path": "apps/server/src/mcp/toolkits/project/tools.ts",
-      "sha256": "c383246fb1ac6ca7ca1f21080140a60f26af74ae376ac149fc9ec53da9e72264"
+      "sha256": "2e279446913b33ead491703c703f4529f1ffa7815c59e28bddc8c52f77a02060"
     },
     {
       "path": "packages/contracts/src/orchestrationV2.ts",
-      "sha256": "b24c91d37068a710da0c5755bef235dc09abd71a386609b40f8aed65f92dcec8"
+      "sha256": "a9abf31bfabc5c49dfe444665bdc50851bb8858e5c038da8fdf175f5e24065b3"
     }
   ]
 }

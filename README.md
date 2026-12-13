@@ -8,7 +8,7 @@ pstack helps agents write less, higher quality code through deliberate design, i
 
 `/statechart` checks TLA+ models or Lean 4 proofs and produces Mermaid charts. Lean checks require v4.34.1 and report unproven gaps, failing steps, native computation and custom axioms. The charts support review; they do not replace a separate build or axiom verification gate.
 
-Compatibility tracks **stable T3 Code v0.1.15**, pinned in [t3-runtime.lock.json](t3-runtime.lock.json). Nightly-only functionality stays optional. Runtime capabilities must still be checked for the installed app/provider combination. The runtime contract covers catalog models and budgets, isolated async delegates, complete scoped activity reads despite compact previews, parent-owned PR watches, custom PR identities and merge-readback recovery, user-approved conversation handoffs, scoped queue reads, schedules and private secret delivery. Beta Workflows do not replace the source's existing playbooks. See [the stable review](maintenance/t3-0.1.15-review.md).
+Compatibility tracks **stable T3 Code v0.1.16**, pinned in [t3-runtime.lock.json](t3-runtime.lock.json). Nightly-only functionality stays optional. Runtime capabilities must still be checked for the installed app/provider combination. The runtime contract covers catalog models and budgets, isolated async delegates, guarded sends and pending questions, complete scoped activity reads, parent-owned PR watches and truthful snooze handoffs, user-approved conversation moves, scoped queues and schedules, and private secrets. Beta grouping/windows and Workflows do not replace the source's playbooks. See [the stable review](maintenance/t3-0.1.16-review.md).
 
 ## Install in WSL or Linux
 

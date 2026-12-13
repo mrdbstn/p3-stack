@@ -4048,8 +4048,8 @@
       "source": "skills/statechart/scripts/test/lean-cli.test.ts",
       "target": "skills/statechart/scripts/test/lean-cli.test.ts",
       "upstreamSha256": "e5b12c3cbb50cf60f8dc2cc90060d3623922ee39b0599062d63443228391b067",
-      "portSha256": "e5b12c3cbb50cf60f8dc2cc90060d3623922ee39b0599062d63443228391b067",
-      "kind": "exact"
+      "portSha256": "82a4dfd88ed399784470bb99add4e7add2d49b79f767f4a299a930a4d66f41ac",
+      "kind": "adapted"
     },
     {
       "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean",

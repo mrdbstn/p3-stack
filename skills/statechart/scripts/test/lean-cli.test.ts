@@ -189,7 +189,7 @@ for (const [sig, expectedCode] of [
       const fakeExtractor = path.join(tmp, "slow-extract.mjs");
       fs.writeFileSync(
         fakeExtractor,
-        `import fs from "node:fs";\nfs.writeFileSync(${JSON.stringify(marker)}, String(process.pid));\nsetInterval(() => {}, 1000);\n`,
+        `import fs from "node:fs";\nfs.writeFileSync(${JSON.stringify(marker + ".tmp")}, String(process.pid));\nfs.renameSync(${JSON.stringify(marker + ".tmp")}, ${JSON.stringify(marker)});\nsetInterval(() => {}, 1000);\n`,
       );
       const out = path.join(tmp, "out");
       const child = spawn(process.execPath, [entryTs, leanPath, "t", "--out", out], {
@@ -264,7 +264,7 @@ test("extractFacts AbortSignal kills spawned child process", async () => {
     const fakeExtractor = path.join(tmp, "slow.mjs");
     fs.writeFileSync(
       fakeExtractor,
-      `import fs from "node:fs";\nfs.writeFileSync(${JSON.stringify(marker)}, String(process.pid));\nsetInterval(() => {}, 1000);\n`,
+      `import fs from "node:fs";\nfs.writeFileSync(${JSON.stringify(marker + ".tmp")}, String(process.pid));\nfs.renameSync(${JSON.stringify(marker + ".tmp")}, ${JSON.stringify(marker)});\nsetInterval(() => {}, 1000);\n`,
     );
     process.env.STATECHART_LEAN_EXTRACT_CMD = fakeExtractor;
     delete process.env.STATECHART_LEAN_REPLAY;
