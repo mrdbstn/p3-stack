@@ -83,6 +83,8 @@ The parent runs the playbook. Use `delegate_task` with `mode: "async"`, a comple
 
 Resolve explicit roles in `p3-models.md` through the live catalog. Missing roles, `auto`, and `inherit-parent` omit `target`, without a pinned implementation-agent default. Code playbooks read their own role; prose/judgment use `judgment and prose`; trivial mechanics use `swarm workers`. Keep honoring existing files without `# defaults: 3` and recommend rerunning `/setup-p3` once per session.
 
+Upstream's preference slugs combine family, version, effort, and speed. Translate a legacy slug into a catalog target of the same family at the closest available version, with effort and speed in supported options; omit unsupported options and report the limit. Already resolved catalog IDs and options stay intact. Pass the explicit target on each spawn. If the family is unavailable, inherit the parent and say so where the calling skill permits it; Arena still skips a judge that cannot satisfy its different-vendor gate. Worker instructions pin no model, so omitted targets inherit the parent.
+
 - Prefer detected Opus 5.5 for code, prose, and judgment at xhigh, with a supported fast option.
 - Prefer detected Opus 5.5 for trivial mechanics, swarm workers, and verification at high with a supported fast option.
 - Review panels prefer Fable 5.2 and Opus 5.5 at high, and Gemini 4 Neon at xhigh. The default judge pool uses Opus and Gemini 4 Neon, since Fable shares Opus's vendor.

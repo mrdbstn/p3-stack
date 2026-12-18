@@ -10,6 +10,12 @@ Read [the T3 runtime contract](../p3-mode/references/t3-runtime.md). Use catalog
 
 Write `p3-models.md` in the current project by default. Offer `~/.agents/p3-models.md` as the global option and ask which location. The project file wins.
 
+## Model values in T3
+
+Upstream defaults use combined slugs for preferences such as Opus 5.5 at xhigh with fast, combining family, version, effort, and speed. Translate these preferences into a detected T3 provider instance, the closest available version of the same model family, and its advertised options. Store effort separately from the model ID; omit unsupported effort or speed and report the limit. If that family is unavailable, propose `inherit-parent` and report the lost family or diversity. Do not silently substitute another family. Arena's different-vendor judge gate still applies and can require skipping its judge.
+
+A confirmed catalog ID is already translated, even if its spelling resembles an upstream slug. Keep its full namespace and configured options. Compare legacy values and defaults only after mapping both to the catalog representation. Never strip suffixes from an actual catalog ID by guesswork.
+
 ## Steps
 
 ### 1. Detect available models
@@ -24,6 +30,8 @@ In every file, including `# defaults: 3`, migrate non-Neon Gemini 4 entries and 
 
 A file without `# defaults: 3` predates these defaults. Migrate `unlimited` to `large`, since explicit roles are capped at xhigh. Recommend the new Opus/Gemini judge pool instead of the previous three-entry Fable/Opus/Gemini default. T3's older setup selected catalog models, so a name alone cannot prove an entry was generated rather than chosen. Apart from the explicit Gemini migration above, preserve deliberate targets, lists, speed choices, and aliases; show ambiguous changes for step 3(c)'s review instead of silently replacing them. Say which values changed.
 
+After those migrations, map any remaining legacy upstream slugs that the catalog does not accept using Model values in T3. Show each old value, proposed target/options or inheritance, and any ambiguity in step 3(c). Keep already valid catalog targets; this conversion is not authority to replace deliberate choices.
+
 ### 3. Budget, map, and confirm
 
 **(a) Ask for a budget.** Name the current budget and offer these three labels. On a fresh setup, recommend large.
@@ -32,7 +40,7 @@ A file without `# defaults: 3` predates these defaults. Migrate `unlimited` to `
 - `medium — high reasoning`
 - `small — medium reasoning`
 
-**(b) Apply it.** Prefer detected Opus 5.5 for code, prose, judgment, and swarm work. Arena runners and Interrogate reviewers prefer one each of detected Fable 5.2, Opus 5.5, and Gemini 4 Neon. The default cross-judge pool prefers Opus and Gemini 4 Neon, since Fable and Opus share one vendor. When unavailable, choose supported capability equivalents and report missing diversity. Never fabricate an ID or option. Preserve existing model choices on re-runs except for step 2's explicit migrations or the user's changes.
+**(b) Apply it.** Prefer detected Opus 5.5 for code, prose, judgment, and swarm work. Arena runners and Interrogate reviewers prefer one each of detected Fable 5.2, Opus 5.5, and Gemini 4 Neon. The default cross-judge pool prefers Opus and Gemini 4 Neon, since Fable and Opus share one vendor. Map defaults as well as legacy values using Model values in T3: choose the closest available version of the same family, or propose inheritance and report missing diversity when that family is unavailable. Never fabricate an ID or option. Preserve existing model choices on re-runs except for step 2's explicit migrations or the user's changes.
 
 Code and judgment/prose start at xhigh. Swarm workers and panel entries start at high, except each Gemini 4 Neon panel entry has its own xhigh starting target. Large keeps each starting effort, medium lowers it one step, and small lowers it two on `xhigh > high > medium > low`, clamped at low. Thus the Neon panel target is xhigh/high/medium for large/medium/small, while Fable and Opus panel targets are high/medium/low. Rebuild from starting efforts on each run so the same budget is idempotent. No explicit role exceeds xhigh. Use the highest advertised effort at or below the target, or mark the role as needing a choice when none fits. Omit unsupported effort options. Aliases do not change.
 
@@ -53,6 +61,7 @@ Write the complete catalog model ID, including namespaces, after its provider in
 ```
 # p3 model configuration. Delete a role line to inherit the parent.
 # Aliases auto and inherit-parent omit delegate_task target; panel entries still count.
+# Pass each explicit entry as target providerInstanceId/model/options, keeping effort in options.
 # defaults: 3
 # budget: large (xhigh)
 feature, refactoring: <providerInstanceId>/<model> (<options>)
