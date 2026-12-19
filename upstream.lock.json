@@ -436,7 +436,7 @@
       "source": "skills/poteto-mode/playbooks/opening-a-pr.md",
       "target": "skills/p3-mode/playbooks/opening-a-pr.md",
       "upstreamSha256": "a14cf04833cd6a3eb899fb8814759c937294d0faa3da1ef09d568f45002026b4",
-      "portSha256": "e8e6354fbe5f87b7216198cf650af55676b05fd6a0da691d63bd98abdd5beb09",
+      "portSha256": "ea0b0d55bc4f72874b9190e638f03729105e1096e1895f732358d6e2bc83b649",
       "kind": "adapted"
     },
     {
