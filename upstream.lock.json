@@ -366,14 +366,14 @@
       "source": "skills/poteto-mode/playbooks/autonomous-run.md",
       "target": "skills/p3-mode/playbooks/autonomous-run.md",
       "upstreamSha256": "4e0434b500a9c20871a6a1fa84b33da58317728f5438a6a9204372906e98b5fa",
-      "portSha256": "d53ede10016a6f62a1a80f0ed81fe1ebb1eb0e3cf07bd522e019306d4d307dd1",
+      "portSha256": "c7d4bf0710f2a58992f85706fd5185f2a1b05b33d5c33e5f83c1377a31692694",
       "kind": "adapted"
     },
     {
       "source": "skills/poteto-mode/playbooks/autopilot-full.md",
       "target": "skills/p3-mode/playbooks/autopilot-full.md",
       "upstreamSha256": "2a8856b7e11590f6faba87c11520e0a20f46c78dbfdaac5eceab48ea308bf787",
-      "portSha256": "754740023021baf5290a672a8de1de662ba5b6433a6a4416fca8eb0833dfabfd",
+      "portSha256": "6e9cb5f63ea1d16492b47347f6c07500470bdb1625b56b440c6a44dead43c315",
       "kind": "adapted"
     },
     {
@@ -394,7 +394,7 @@
       "source": "skills/poteto-mode/playbooks/bug-fix.md",
       "target": "skills/p3-mode/playbooks/bug-fix.md",
       "upstreamSha256": "eef68686ea0128d36979c39ce88f5cd5c248eb4e58f1ca3229692b9902961170",
-      "portSha256": "02ed298644498a391b1a17da820c294a8e0c8ff96c91f27333129445e470e4e0",
+      "portSha256": "29c7c5b2c573f98e2276aaf02c69a64d519a824f38008b3159a38ed2f4f60e91",
       "kind": "adapted"
     },
     {
@@ -485,7 +485,7 @@
       "source": "skills/poteto-mode/playbooks/shipping.md",
       "target": "skills/p3-mode/playbooks/shipping.md",
       "upstreamSha256": "486a6211859eeacfc9a85c7a9d2632b7dddecad189a6b2551212ef274ef1d85c",
-      "portSha256": "6616ed8aa3574a68f00e9269c22e35fdfa90618ead00c58770f74e6637ede88b",
+      "portSha256": "801383bfedd42580c5d05ce13525efd55d56e3979bafac09f0bbe86484adc2a0",
       "kind": "adapted"
     },
     {
