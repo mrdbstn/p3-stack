@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/backnotprop/pstack",
-  "commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+  "commit": "dc8edf6e5e0dcff3bfd5ab6e4390916df0ad0c44",
   "version": "0.15.51",
   "scope": "All skills and bundled support files. Harness-neutral principles stay exact. See PORTING.md for reviewed T3 adaptations.",
   "files": [
@@ -344,8 +344,8 @@
     {
       "source": "skills/poteto-mode/SKILL.md",
       "target": "skills/p3-mode/SKILL.md",
-      "upstreamSha256": "cd646eaecb96a574bc5ea35b3f8ad719388152e540e7afbdf60148c368e3fb23",
-      "portSha256": "eaed0943191d55e273d59ba21d68a08b84fc23f1cd0cbf576fb8792c76d5cfea",
+      "upstreamSha256": "13b18bfecadda703bdcfdc492db8a5bc7bbab11809339995ed01c20e20acca25",
+      "portSha256": "bcd243d49f64be62f0cdaf1b3c90880e1ef8ec12e5a21fcad5365a3b937c5bad",
       "kind": "adapted"
     },
     {
@@ -624,8 +624,8 @@
     {
       "source": "skills/poteto-mode/scripts/worktree-audit.sh",
       "target": "skills/p3-mode/scripts/worktree-audit.sh",
-      "upstreamSha256": "ff61f1c71b5575997c0627825a994c96ca3db8672bf8bc1a165e36d5d900f7dc",
-      "portSha256": "ff61f1c71b5575997c0627825a994c96ca3db8672bf8bc1a165e36d5d900f7dc",
+      "upstreamSha256": "a577bd5b09991dd661ea3d49b781a48e4e8e9e46af65f0f27135f127c56f852a",
+      "portSha256": "a577bd5b09991dd661ea3d49b781a48e4e8e9e46af65f0f27135f127c56f852a",
       "kind": "exact"
     },
     {
