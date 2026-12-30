@@ -105,4 +105,6 @@ Write short declarative sentences with no long dash and no colon as a connector.
 
 Match the task and read its steps at `playbooks/<title>.md`, with the title in kebab case. Copy the steps into the todo tool first. Large, cross-cutting, unattended, or otherwise unmatched work routes to **figure-it-out**.
 
+Use the task-list tool actually exposed by the harness. If none is available, keep the checklist in your reply and update it at each phase; do not skip the checklist or invent a tool name.
+
 Investigation, Bug fix, Perf issue, Hillclimb, Runtime forensics, Trace forensics, Feature, Refactoring, Prototype, Visual parity, Authoring a skill, Eval, Babysit, Shipping, Autonomous run, Autopilot-full, Autopilot-stack, Session pickup, Pause safely, Multi-phase plan, Worktree cleanup, Opening a PR.

@@ -36,6 +36,8 @@ The root `agents/` files are retained from the original port for source compatib
 
 ## Compatibility evidence
 
+Reviewed mirror `dc8edf6e5e0dcff3bfd5ab6e4390916df0ad0c44`'s task-list fallback and worktree audit fixes. Adapt task lists to the exposed tool or a maintained reply checklist. Import literal rg/grep matching and symlink-directory traversal exactly; audit buckets stay advisory and T3 cleanup retains scoped native evidence and ownership gates. See [the semantic review](maintenance/worktree-audit-20261230-review.md). Stable v0.1.18 remains the runtime baseline.
+
 Reviewed stable v0.1.18's compact thread/project reads, complete PR check/comment/patch evidence and user-requested scheduling rule. Four playbooks adapt scheduling mechanics while preserving in-session monitoring, no delegate polling, proof and parent ownership. Keep existing requested automations unchanged. See [the scoped review](maintenance/t3-0.1.18-review.md); live provider evaluation remains unavailable.
 
 Reviewed mirror `b5041504c48fc9b357237d79e1fb6ebcbfe277ce`'s Hermes Agent harness addition, still 0.15.51. Its only imported delta adds Hermes's name and delegation mapping to the source root skill. Existing T3 task/target, async isolation, catalog and proof mechanics remain applicable; keep the skill body unchanged and record the reviewed source hash. The external Hermes adapter is review context, not a T3 API or installed dependency. See [the semantic review](maintenance/hermes-harness-20261220-review.md). Stable v0.1.17's seven hashes remain current; live provider evaluation is unavailable.
